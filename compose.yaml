@@ -59,7 +59,8 @@ services:
     # pids 算的是 thread：每個 Slack session 帶一組 codex app-server 與 MCP（codegraph、chrome-devtools），
     # 約 100 條。1024 在 9 個 session 時用完，第 10 個開不了 thread、回 JSON-RPC -32603。
     # 4096 = max_sessions（config/openab.toml）× ~110，再留給 install、dev server。
-    cpus: 6.0
+    # Docker 拒絕超過 host 核心數的 cpus；deployment host 是 4 核。
+    cpus: 4.0
     mem_limit: 8g
     pids_limit: 4096
     stop_grace_period: 30s
