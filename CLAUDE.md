@@ -19,7 +19,7 @@
 ## 兩份 agent 指引不同
 
 - `/CLAUDE.md` 是給維護這個 deployment repo 的 agent，也就是你正在讀的檔案。
-- `/agents/AGENTS.md` 是 company agent 的 bot 專屬規則。container 內 `agents/bin/agent-sync` 把它接在維護者個人規則（agent-config 的 `instructions/agents-md/AGENTS.md`）後面，寫成 `~/.codex/AGENTS.md`。只寫跟維護者機器不同的地方。
+- `/agents/AGENTS.md` 是 company agent 的 bot 專屬規則。container 內 `agents/bin/agent-sync` 把它接在維護者個人規則（agent-config 的 `extras/agents-md/AGENTS.md`）後面，寫成 `~/.codex/AGENTS.md`。只寫跟維護者機器不同的地方。
 
 維護指令寫在這裡，bot runtime 規則寫在 `agents/AGENTS.md`。
 

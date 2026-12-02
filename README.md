@@ -83,7 +83,7 @@ R2 bucket 必須手動設定 `incoming/` prefix 的 **1 天 lifecycle expiration
 
 - `CONTEXT.md`：角色與領域詞彙。
 - `CLAUDE.md`：給維護這個 deployment repo 的 agent；不會 mount 進 container。
-- `agents/AGENTS.md`：bot 專屬規則，只寫跟維護者機器不同的地方。agent-sync 把它接在維護者個人規則（agent-config 的 `instructions/agents-md/AGENTS.md`）後面，寫成 container 內的 `~/.codex/AGENTS.md`。
+- `agents/AGENTS.md`：bot 專屬規則，只寫跟維護者機器不同的地方。agent-sync 把它接在維護者個人規則（agent-config 的 `extras/agents-md/AGENTS.md`）後面，寫成 container 內的 `~/.codex/AGENTS.md`。
 - `docs/system-design.md`：系統設計、信任邊界、流程與驗收情境。
 - `docs/runbook.md`：首次安裝、Discord bot 設定、日常操作與人工 release gate。
 - `docs/adr/`：不容易從設定本身看懂的決策理由。

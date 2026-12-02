@@ -22,7 +22,7 @@ HOME = Path.home()
 CODEX_HOME = Path(os.environ.get("CODEX_HOME", HOME / ".codex"))
 PROVIDER_CONFIG = Path("/etc/codex/config.toml")
 BOT_RULES = Path("/etc/codex/AGENTS.bot.md")
-PERSONAL_RULES = HOME / "snapshots/agent-config/instructions/agents-md/AGENTS.md"
+PERSONAL_RULES = HOME / "snapshots/agent-config/extras/agents-md/AGENTS.md"
 MCP_HEADER = "[mcp_servers"
 
 
