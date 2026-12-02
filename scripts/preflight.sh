@@ -69,7 +69,7 @@ python3 -c 'import json,sys; assert json.load(open(sys.argv[1]))["models"]' "$RO
 # snapshots may live in it.
 [[ -d "$SNAPSHOT_ROOT" ]] || fail "snapshot root missing: $SNAPSHOT_ROOT (run scripts/install-sync-cron.sh)"
 # agent-sync builds the bot's skills, MCP and rules from agent-config; pre_boot aborts without them.
-for path in skills mcp.yaml instructions/agents-md/AGENTS.md; do
+for path in skills mcp.yaml extras/agents-md/AGENTS.md; do
   [[ -e "$SNAPSHOT_ROOT/agent-config/$path" ]] || fail "missing $SNAPSHOT_ROOT/agent-config/$path (agent-sync reads it)"
 done
 # Docker would create a missing bind source as root and the container could not
